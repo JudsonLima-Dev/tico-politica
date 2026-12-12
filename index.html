@@ -22,44 +22,47 @@ small{color:#6b5e55}li{margin:.3em 0}
 <h2>2. Quais dados o app usa</h2>
 <ul>
 <li><b>Dados que você escreve no app:</b> o que comeu, água, humor, peso e medidas, treinos, jejum, ciclo, receitas, lista de compras, gastos, lembretes e notas. Alguns são dados de saúde, que a LGPD chama de dados sensíveis.</li>
-<li><b>Cadastro de produto (só se você enviar):</b> os números do rótulo, o código de barras e a foto da tabela nutricional, ligados à sua conta, para conferência. A foto é apagada quando a conta é excluída. Os números aprovados continuam no app, sem o seu nome.</li>
+<li><b>Cadastro de produto (só se você enviar):</b> os números do rótulo, o código de barras e a foto da tabela nutricional, ligados à sua conta, para conferência. A foto é apagada quando você pede a exclusão da conta pelo app (mesmo que depois desista) ou quando a conta é excluída. Os números aprovados continuam no app, sem o seu nome.</li>
 <li><b>Aviso de alimento errado (só se você enviar):</b> qual é o alimento e o tipo de erro, ligados à sua conta, para corrigirmos a informação.</li>
-<li><b>Feedback do beta (só se você enviar):</b> o texto que você escrever, a versão do app e o tipo e a versão do sistema do aparelho.</li>
+<li><b>Opinião sobre o app (só se você enviar):</b> o texto que você escrever, a versão do app e o tipo e a versão do sistema do aparelho.</li>
 <li><b>Seu perfil:</b> nome ou apelido, idade, objetivos e preferências que você informar.</li>
-<li><b>Conta (só se você criar):</b> e-mail, ou conta Google, para entrar e recuperar a senha.</li>
+<li><b>Conta (obrigatória):</b> para usar o Tico é preciso criar uma conta, com e-mail e senha ou com a conta Google. Guardamos o e-mail e um identificador da conta; pelo Google, também o nome e a foto do perfil. A senha é guardada de forma embaralhada, que não dá para ler.</li>
+<li><b>Registros da conta no servidor:</b> as autorizações que você deu (qual, quando e qual versão do texto), a data e a hora de cada uso da inteligência artificial (para contar o limite), o envio do e-mail de boas-vindas e, se houver, a data marcada para a exclusão.</li>
 <li><b>Câmera:</b> usada para ler o código de barras de produtos e, se você quiser, fotografar o perfil, o prato, o rótulo de um produto, exames e fotos de progresso. As fotos de exames e de progresso ficam só no seu aparelho.</li>
 <li><b>Foto do prato:</b> só se você concordar antes, a foto é enviada a uma inteligência artificial para dizer quais alimentos aparecem. O Tico não guarda essa foto. A resposta pode ter erro: confira antes de anotar.</li>
 <li><b>Microfone:</b> só quando você toca em Falar. Quem transforma a fala em texto é o serviço de voz do próprio celular (no Android, em geral o do Google), que pode enviar o áudio aos servidores dele. O Tico não grava nem guarda o áudio.</li>
 <li><b>Pedidos por voz:</b> quando o celular não entende sozinho o que você pediu, e só se você concordar antes, o texto do que você falou (não o áudio) é enviado a uma inteligência artificial (Claude, da empresa Anthropic, Estados Unidos) para saber qual ação fazer. Vai sem seu nome nem e-mail, e o Tico não guarda o texto. Frases sobre risco à vida ou sofrimento com a comida não são enviadas.</li>
 <li><b>Localização aproximada:</b> usada só no modo viagem, para descobrir em que país você está. Pode ser recusada, e o app continua funcionando.</li>
-<li><b>Notificações:</b> lembretes que você mesmo cria.</li>
+<li><b>Notificações:</b> lembretes e avisos agendados no próprio celular, só se você permitir.</li>
 <li><b>Biometria:</b> se você ligar o bloqueio por digital ou rosto, quem confere é o próprio Android. O Tico não recebe nem guarda sua biometria.</li>
 </ul>
 
 <h2>3. Onde os dados ficam</h2>
-<p>Por padrão, <b>seus dados ficam só no seu aparelho</b>. Nada de saúde é enviado a servidor sem a sua escolha.</p>
-<p>Se você ligar o <b>backup na nuvem</b>, pedimos um consentimento específico e os dados passam a ser guardados em um servidor seguro (Supabase), protegidos para que só a sua conta os leia. Você pode desligar o backup e apagar a cópia da nuvem quando quiser.</p>
+<p>Os registros que você faz no app (comida, água, humor, medidas, ciclo, exames e os demais) <b>ficam no seu aparelho</b>. Os dados da conta da seção 2 ficam em um servidor. Dado de saúde só sai do aparelho quando você escolhe: ao ligar a cópia na nuvem, ao autorizar a foto do prato ou o pedido por voz, ou quando você mesmo escreve algo numa opinião enviada.</p>
+<p>A <b>cópia na nuvem</b> faz parte do Tico Pro e só liga com um consentimento específico. Ela leva os registros do app (inclusive dados de saúde). Os registros de apoio em momentos difíceis ficam só no seu aparelho; as fotos não vão. Só a sua conta pode ler a cópia. Você pode apagar a cópia em Você &gt; Conta. Você pode apagá-la mesmo depois que a assinatura acabar.</p>
+<p><b>O servidor fica nos Estados Unidos.</b> A conta, os registros da conta, a cópia na nuvem e as fotos de rótulo ficam guardados lá (empresa Supabase). Anthropic, RevenueCat e Google também tratam dados nos Estados Unidos (o Google, também em outros países). Ou seja: seus dados saem do Brasil. Fazemos isso porque é necessário para prestar o serviço que você pediu (conta e assinatura) e, para dados de saúde, com o seu consentimento (LGPD, art. 33). Se você não quiser esse envio, não ligue a cópia, não use a foto do prato nem autorize o pedido por voz; sem a conta, porém, o app não funciona.</p>
 
 <h2>4. Com quem compartilhamos</h2>
 <p><b>Não vendemos seus dados e não usamos anúncios.</b> Também não usamos seus dados para publicidade nem para rastrear você em outros apps.</p>
 <ul>
-<li><b>Supabase</b>: hospeda a conta e o backup na nuvem, se você os usar.</li>
-<li><b>Anthropic</b>: recebe a foto do prato ou o texto de um pedido por voz, só se você usar essas opções e concordar.</li>
-<li><b>Google</b>: se você escolher entrar com a conta Google, e a Google Play, para cobrar assinaturas.</li>
-<li><b>RevenueCat</b>: se você assinar o Tico Pro, recebe o identificador da sua conta e os dados da compra para liberar o que é pago.</li>
-<li><b>Gmail (Google)</b>: entrega o e-mail de boas-vindas ao endereço da sua conta.</li>
+<li><b>Supabase</b> (Estados Unidos): hospeda a conta, os registros da conta, as fotos de rótulo e, se você ligar, a cópia na nuvem.</li>
+<li><b>RevenueCat</b> (Estados Unidos): cuida da assinatura. Recebe o identificador da conta de <b>todas as pessoas que entram no app</b>, mesmo sem assinar, quando o app abre e quando você usa a foto do prato ou o pedido por voz com inteligência artificial (para saber se a conta tem o Pro), além de informações técnicas do aparelho. Se você assinar, recebe também os dados da compra.</li>
+<li><b>Anthropic</b> (Estados Unidos): recebe a foto do prato ou o texto de um pedido por voz, só se você usar essas opções e concordar.</li>
+<li><b>Google</b>: a entrada com a conta Google, se você escolher; a Google Play, que cobra as assinaturas; e o serviço de voz do celular, quando você toca em Falar.</li>
+<li><b>Gmail (Google)</b>: entrega o e-mail de boas-vindas e os códigos e respostas que mandamos ao endereço da sua conta.</li>
 <li><b>Open Food Facts</b>: ao ler um código de barras, só o número do código é enviado para buscar o produto. Ao tocar em procurar produto de marca, só o que você escreveu na busca é enviado. Nos dois casos não vai seu nome nem seu e-mail; como em qualquer acesso pela internet, o serviço vê o endereço de rede do aparelho.</li>
+<li><b>Sites de receita</b>: se você colar um endereço para trazer uma receita, o app abre aquele site, que vê o endereço de rede do aparelho.</li>
 </ul>
-<p>A foto do prato usa o Claude, da empresa Anthropic (Estados Unidos). Vai só a foto, sem seu nome nem e-mail. Pelas regras para empresas, ela não é usada para treinar a inteligência artificial e pode ficar guardada por um tempo limitado, por segurança. Você pode parar de enviar fotos a qualquer momento, na própria tela da foto. Se um dia o Tico oferecer conversa com inteligência artificial, haverá um novo aviso e um consentimento específico.</p>
+<p>A foto do prato usa o Claude, da empresa Anthropic (Estados Unidos). Vai só a foto, sem seu nome nem e-mail. Pelas regras para empresas, a foto e o texto do pedido por voz não são usados para treinar a inteligência artificial e podem ficar guardados pela Anthropic por um tempo limitado, por segurança. Você pode parar de enviar fotos ou falas a qualquer momento, na própria tela da foto ou de voz. Se um dia o Tico oferecer conversa com inteligência artificial, haverá um novo aviso e um consentimento específico.</p>
 
 <h2>5. Seus direitos</h2>
 <p>Você pode, a qualquer momento: confirmar que usamos seus dados, acessá-los, corrigi-los, exportá-los, apagar tudo e retirar consentimentos. Para pedir qualquer uma dessas coisas, escreva para o e-mail da seção 9. Para excluir a conta e os dados da nuvem, veja o <a href="excluir-conta.html">passo a passo</a>. Os <a href="termos.html">Termos de Serviço</a> também estão disponíveis. Respondemos em até 15 dias. Os dados que ficam só no aparelho você também apaga removendo o app.</p>
 
 <h2>6. Por quanto tempo guardamos</h2>
-<p>Enquanto você usar o app. Quando você pede a exclusão da conta, ela é apagada depois de 14 dias, e dá para desistir nesse prazo; pelo botão de excluir agora, a exclusão é imediata. Os dados que ficam só no aparelho são removidos quando você apaga o app ou escolhe "apagar tudo".</p>
+<p>Enquanto você tiver a conta. Quando você pede a exclusão, a conta é apagada depois de 14 dias, e dá para desistir nesse prazo; pelo botão de excluir agora, a exclusão é imediata. Os dados que ficam só no aparelho são removidos quando você apaga o app ou escolhe "apagar tudo". <b>Excluir a conta não cancela a assinatura</b>: cancele também na Google Play. O registro que a RevenueCat e a Google Play têm das compras não é apagado junto; para pedir a exclusão na RevenueCat, escreva para nós.</p>
 
 <h2>7. Crianças e adolescentes</h2>
-<p>O Tico é para <b>maiores de 18 anos</b>. Ao começar, o app pergunta o ano de nascimento e, se a pessoa tiver menos de 18 anos, não segue e não guarda nada do que foi digitado. Se soubermos que um menor de 18 anos criou conta, apagamos os dados dele.</p>
+<p>O Tico é para <b>maiores de 18 anos</b>. Depois de criar a conta, o app pergunta o ano de nascimento; se a pessoa tiver menos de 18 anos, o app não segue e não guarda o que foi respondido nas perguntas. Se a conta foi criada há menos de 24 horas, o app a apaga; se for mais antiga, peça a exclusão pelo e-mail da seção 9. Se soubermos que um menor de 18 anos criou conta, apagamos os dados dele.</p>
 
 <h2>8. Segurança</h2>
 <p>Usamos conexão criptografada (HTTPS), bloqueio opcional por biometria, acesso à nuvem restrito à sua conta e a regra de não enviar dado de saúde a serviços de análise ou propaganda. Nenhum sistema é 100% imune, e avisaremos você e a autoridade competente em caso de incidente relevante.</p>
@@ -69,5 +72,6 @@ small{color:#6b5e55}li{margin:.3em 0}
 
 <h2>10. Mudanças nesta política</h2>
 <p>Se algo importante mudar, avisaremos no app e atualizaremos a data no topo desta página.</p>
+<!-- Falta o responsável informar antes de vender: nome completo ou empresa, CPF ou CNPJ e endereço. Não publicar campo vazio. -->
 </body>
 </html>
